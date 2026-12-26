@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For teachers: Same Mistake</title>
+  <meta name="description" content="Paste a class's answers and see which students share the same small mistake.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="read">
+    <a class="noprint" href="index.html">Back to the app</a>
+    <h1>Teach one group, not thirty students.</h1>
+    <p class="lead">Give your class 6 questions. Paste their answers. See who shares the same small mistake.</p>
+    <div class="card"><h2 style="margin:0">1. The 6 questions</h2><ol class="sheet" id="sheet"></ol></div>
+    <div class="card noprint">
+      <h2 style="margin:0">2. Their answers</h2>
+      <p>One student per line. Use initials, not names. Leave a dash if they skipped one.</p>
+      <textarea id="answers" aria-label="Class answers" spellcheck="false" placeholder="AB: 424, 326, 325, 434, 526, 545"></textarea>
+      <div class="row"><button type="button" class="main" id="check">Show the groups</button><button type="button" class="second" id="sample">Load a sample class</button></div>
+      <p class="soft" id="note" role="status"></p>
+    </div>
+    <div id="groups" aria-live="polite"></div>
+    <p class="soft noprint">Nothing is sent anywhere. The answers stay on this page and are gone when you close it.</p>
+  </main>
+  <script src="js/rules.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/worksheet.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>

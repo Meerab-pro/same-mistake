@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Does it work? Same Mistake</title>
+  <meta name="description" content="How Same Mistake finds a hidden rule, how we tested it, and what it can’t do.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="read">
+    <a href="index.html">Back to the app</a>
+    <h1>Does it work?</h1>
+    <p class="lead">Here is what it does, how we tested it, and what it can’t do.</p>
+    <h2>The problem</h2>
+    <p>A page of red marks tells a student how many answers were wrong. It doesn’t tell them why. But mistakes in subtraction often follow a rule. Researchers found this out long ago: many students use the same small rule again and again <a href="#r1">[1]</a>.</p>
+    <h2>How it finds the rule</h2>
+    <ul class="plain">
+      <li>It knows 8 small mistakes, and the answer each one gives to any question.</li>
+      <li>It picks the next question so the rules still possible would give different answers.</li>
+      <li>It names a rule only when it is at least 90% sure and at least 2 answers match.</li>
+      <li>Then it seals a guess before you see the next question. The guess can’t change after that.</li>
+    </ul>
+    <h2>How we tested it</h2>
+    <p>We made computer students and let the app question them. <strong>These are not real children.</strong></p>
+    <div class="card wide" id="results"><table><thead><tr><th>Computer-made students</th><th>How many</th><th>We named a rule</th><th>It was the right rule</th><th>Our guess was right</th></tr></thead><tbody><tr><td>Follow one rule, 0% careless slips</td><td>8,000</td><td>100.0%</td><td>100.0%</td><td>100.0%</td></tr><tr><td>Follow one rule, 10% careless slips</td><td>8,000</td><td>100.0%</td><td>100.0%</td><td>89.9%</td></tr><tr><td>Follow one rule, 20% careless slips</td><td>8,000</td><td>99.1%</td><td>100.0%</td><td>80.2%</td></tr><tr><td>Write random numbers</td><td>1,000</td><td>0.0%</td><td>-</td><td>-</td></tr><tr><td>Know how, 20% careless slips</td><td>1,000</td><td>0.6%</td><td>-</td><td>-</td></tr><tr><td>Mix two rules at random</td><td>1,000</td><td>87.5%</td><td>100.0% (one of the two)</td><td>-</td></tr></tbody></table></div>
+    <p>With careless slips, our sealed guess misses more often, because a slip is luck and not a rule. When that happens, the app says so and asks more questions.</p>
+    <p>Students who mix two rules are the hardest. The app usually names one of the two, and can miss the other.</p>
+    <h2>What it can’t do</h2>
+    <ul class="plain">
+      <li>It only knows subtraction with 3-digit numbers, and 8 small mistakes. There are more.</li>
+      <li>It has not been tested with a real class.</li>
+      <li>It is a helper, not a school test. A teacher knows the student better.</li>
+    </ul>
+    <h2>Source</h2>
+    <p id="r1">[1] Brown, J. S., and Burton, R. R. (1978). Diagnostic models for procedural bugs in basic mathematical skills. <em>Cognitive Science, 2</em>(2), 155–192. <a href="https://doi.org/10.1207/s15516709cog0202_4">doi.org/10.1207/s15516709cog0202_4</a></p>
+    <p>The idea of finding hidden rules is theirs. We add the sealed guess, and a short lesson made for that exact mistake.</p>
+    <p class="soft">A student project. AI helped to build it. No accounts, no tracking, and it works offline.</p>
+  </main>
+</body>
+</html>

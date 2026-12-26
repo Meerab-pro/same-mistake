@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Same Mistake</title>
+  <meta name="description" content="Stuck on subtraction? It might be one small mistake, again and again. Find it and fix it.">
+  <meta name="theme-color" content="#f5f5f7">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='%230071e3'/><path d='M14 22h36v24H14z' fill='white'/><path d='M14 22l18 14 18-14' fill='none' stroke='%230071e3' stroke-width='3.5'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="hero">
+      <p class="name">Same Mistake</p>
+      <h1>It’s not you.<br><span>It’s one small mistake.</span></h1>
+      <p class="lead">A subtraction app for ages 8 to 12. It spots the one habit behind your mistakes, then helps you fix it.</p>
+      <ol class="path" id="path">
+        <li data-part="ask"><b>1</b><div><strong>Answer 5 questions</strong><span>It watches how you do them.</span></div></li>
+        <li data-part="guess"><b>2</b><div><strong>It guesses your next answer</strong><span>Sealed in an envelope before you type.</span></div></li>
+        <li data-part="fix"><b>3</b><div><strong>Fix it in a minute</strong><span>With blocks you can break apart.</span></div></li>
+      </ol>
+      <p class="links"><a href="about.html">Does it work?</a><a href="teacher.html">For teachers</a></p>
+    </div>
+
+    <div class="phone" id="phone">
+      <div class="island" aria-hidden="true"></div>
+      <div class="view" id="view" aria-live="polite">
+        <section class="screen home">
+          <div class="grow center">
+            <div class="envelope" aria-hidden="true"><div class="back"></div><div class="letter"></div><div class="front"></div><div class="flap"></div><div class="seal"></div></div>
+            <h2 class="huge">It’s not you.<br><em>It’s one small mistake.</em></h2>
+            <p class="soft" id="loading">Getting ready…</p>
+            <noscript><p class="soft"><strong>This preview can’t run the app.</strong> Open it in Chrome or Safari.</p><style>#loading { display: none; }</style></noscript>
+          </div>
+        </section>
+      </div>
+      <div class="sam" id="sam" hidden>
+        <span>Sam is a sample student</span>
+        <button type="button" id="pause">Pause</button>
+        <button type="button" id="skip">Skip</button>
+      </div>
+    </div>
+  </main>
+  <script src="js/rules.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
